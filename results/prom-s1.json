@@ -1,0 +1,42 @@
+{
+  "start": [
+    1798739134.3963099,
+    [
+      "prometheus_tsdb_head_samples_appended_total{type=\"float\"} 430140",
+      "prometheus_tsdb_head_samples_appended_total{type=\"histogram\"} 0"
+    ]
+  ],
+  "end": [
+    1798739149.5711358,
+    [
+      "prometheus_tsdb_head_samples_appended_total{type=\"float\"} 1.946685e+06",
+      "prometheus_tsdb_head_samples_appended_total{type=\"histogram\"} 0"
+    ]
+  ],
+  "queries": {
+    "count(up{job=\"lab\"})": [
+      1798739149.69,
+      "100"
+    ],
+    "sum(up{job=\"lab\"})": [
+      1798739149.82,
+      "100"
+    ],
+    "sum(scrape_samples_scraped{job=\"lab\"})": [
+      1798739149.953,
+      "100000"
+    ],
+    "count(lab_value)": [
+      1798739150.084,
+      "100000"
+    ],
+    "sum(count_over_time(lab_value[10s]))": [
+      1798739150.507,
+      "1000000"
+    ],
+    "sum(min_over_time(up{job=\"lab\"}[15s]))": [
+      1798739150.988,
+      "100"
+    ]
+  }
+}

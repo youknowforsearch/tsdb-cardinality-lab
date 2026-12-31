@@ -1,0 +1,47 @@
+{
+  "shards": 100,
+  "interval": "10s",
+  "timeout": "900ms",
+  "generator_sha256": "a281251cd0f049d5c661822b89cfe1fec6784d66f67f749c3f4c20d3b1fa0905",
+  "database": {
+    "image": "prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+    "imageID": "docker.io/prom/prometheus@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c",
+    "args": [
+      "--config.file=/config/scrape.yml",
+      "--storage.tsdb.path=/data",
+      "--storage.tsdb.retention.time=7d"
+    ],
+    "resources": {
+      "limits": {
+        "cpu": "12",
+        "memory": "48Gi"
+      },
+      "requests": {
+        "cpu": "12",
+        "memory": "48Gi"
+      }
+    },
+    "started": "2026-12-31T18:05:13Z",
+    "restarts": 0
+  },
+  "generator": {
+    "image": "golang:1.24.2-alpine",
+    "imageID": "docker.io/library/golang@sha256:7772cb5322baa875edd74705556d08f0eeca7b9c4b5367754ce3f2f00041ccee",
+    "args": [
+      "go build -o /data/gen /config/main.go && exec /data/gen -series 1000000"
+    ],
+    "resources": {
+      "limits": {
+        "cpu": "5",
+        "memory": "6Gi"
+      },
+      "requests": {
+        "cpu": "5",
+        "memory": "6Gi"
+      }
+    },
+    "started": "2026-12-31T18:04:58Z",
+    "restarts": 0
+  },
+  "series": 1000000
+}

@@ -1,0 +1,5 @@
+{
+  "targets": 100,
+  "size_errors": 34,
+  "error": "-promscrape.maxScrapeSize or max_scrape_size in the scrape config (16777216 bytes)."
+}

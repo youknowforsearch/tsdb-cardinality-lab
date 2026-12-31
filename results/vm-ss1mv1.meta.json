@@ -1,0 +1,47 @@
+{
+  "shards": 100,
+  "interval": "10s",
+  "timeout": "900ms",
+  "generator_sha256": "a281251cd0f049d5c661822b89cfe1fec6784d66f67f749c3f4c20d3b1fa0905",
+  "database": {
+    "image": "victoriametrics/victoria-metrics:v1.159.0@sha256:96d3d5b7f49e031b9fab57f4972ac792486fa0efa562bcc3b3113dffb6e1ea14",
+    "imageID": "docker.io/victoriametrics/victoria-metrics@sha256:96d3d5b7f49e031b9fab57f4972ac792486fa0efa562bcc3b3113dffb6e1ea14",
+    "args": [
+      "-promscrape.config=/config/scrape.yml",
+      "-storageDataPath=/data",
+      "-retentionPeriod=7d"
+    ],
+    "resources": {
+      "limits": {
+        "cpu": "12",
+        "memory": "48Gi"
+      },
+      "requests": {
+        "cpu": "12",
+        "memory": "48Gi"
+      }
+    },
+    "started": "2026-12-31T19:46:55Z",
+    "restarts": 0
+  },
+  "generator": {
+    "image": "golang:1.24.2-alpine",
+    "imageID": "docker.io/library/golang@sha256:7772cb5322baa875edd74705556d08f0eeca7b9c4b5367754ce3f2f00041ccee",
+    "args": [
+      "go build -o /data/gen /config/main.go && exec /data/gen -series 1000000 -shards 100"
+    ],
+    "resources": {
+      "limits": {
+        "cpu": "5",
+        "memory": "6Gi"
+      },
+      "requests": {
+        "cpu": "5",
+        "memory": "6Gi"
+      }
+    },
+    "started": "2026-12-31T19:46:34Z",
+    "restarts": 0
+  },
+  "series": 1000000
+}

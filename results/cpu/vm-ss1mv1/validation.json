@@ -1,0 +1,29 @@
+{
+  "active_targets": 100,
+  "first": 1798747018.223,
+  "last": 1798747918.308,
+  "queries": {
+    "sum(sum_over_time(scrape_samples_scraped{job=\"lab\"}[900085ms]))": 90010000,
+    "sum(count_over_time(up{job=\"lab\"}[900085ms]))": 9001,
+    "sum(sum_over_time(up{job=\"lab\"}[900085ms]))": 9001,
+    "sum(count_over_time(lab_value{shard=~\".*0\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*1\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*2\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*3\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*4\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*5\"}[900085ms]))": 9010000,
+    "sum(count_over_time(lab_value{shard=~\".*6\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*7\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*8\"}[900085ms]))": 9000000,
+    "sum(count_over_time(lab_value{shard=~\".*9\"}[900085ms]))": 9000000
+  },
+  "stored_samples": 90010000,
+  "all_scrapes_ok": true,
+  "matching_counts": true,
+  "expected_scrapes": 9000.85,
+  "verified": true,
+  "seconds": 900.085000038147,
+  "cpu_seconds": 471.19,
+  "mean_cores": 0.5234950032275065,
+  "cpu_seconds_per_million": 5.234862793022997
+}

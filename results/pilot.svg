@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 803" width="1120" height="803" role="img" aria-labelledby="title desc">
+<title id="title">Cardinality pilot at 100,000 samples per second</title>
+<desc id="desc">Paired bars show median container RSS and mean CPU cores for each engine. Each bar begins at zero. One early observation window per workload.</desc>
+<rect width="100%" height="100%" fill="#f6f8fc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17283e" font-size="16">
+<text x="32" y="45" font-size="29" font-weight="bold">Fixed ingestion rate, growing series count</text>
+<text x="32" y="79">100,000 samples/s   ·   12 cores and 48 GiB per engine   ·   One pilot per workload</text>
+<g font-weight="bold"><text x="32" y="126">Series</text><text x="144" y="126">Engine</text><text x="310" y="126">Median RSS (MiB)</text><text x="774" y="126">Mean CPU (cores)</text></g>
+<path d="M32 142H1088" stroke="#cfd8e4"/><text x="32" y="189" font-weight="bold">100k</text>
+<text x="144" y="171" fill="#ac451c">Prometheus</text>
+<rect x="310" y="157" width="3.07" height="15" rx="1" fill="#ac451c"/><text x="321.07" y="171">289.0</text>
+<rect x="774" y="157" width="65.66" height="15" rx="1" fill="#ac451c"/><text x="847.66" y="171">0.268</text>
+<text x="144" y="201" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="187" width="1.71" height="15" rx="1" fill="#076a76"/><text x="319.71" y="201">160.6</text>
+<rect x="774" y="187" width="97.76" height="15" rx="1" fill="#076a76"/><text x="879.75" y="201">0.399</text>
+<path d="M32 226H1088" stroke="#cfd8e4"/><text x="32" y="273" font-weight="bold">500k</text>
+<text x="144" y="255" fill="#ac451c">Prometheus</text>
+<rect x="310" y="241" width="7.57" height="15" rx="1" fill="#ac451c"/><text x="325.57" y="255">712.7</text>
+<rect x="774" y="241" width="54.15" height="15" rx="1" fill="#ac451c"/><text x="836.14" y="255">0.221</text>
+<text x="144" y="285" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="271" width="3.39" height="15" rx="1" fill="#076a76"/><text x="321.39" y="285">318.8</text>
+<rect x="774" y="271" width="179.09" height="15" rx="1" fill="#076a76"/><text x="961.10" y="285">0.731</text>
+<path d="M32 310H1088" stroke="#cfd8e4"/><text x="32" y="357" font-weight="bold">1M</text>
+<text x="144" y="339" fill="#ac451c">Prometheus</text>
+<rect x="310" y="325" width="15.31" height="15" rx="1" fill="#ac451c"/><text x="333.31" y="339">1,441.4</text>
+<rect x="774" y="325" width="61.74" height="15" rx="1" fill="#ac451c"/><text x="843.74" y="339">0.252</text>
+<text x="144" y="369" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="355" width="5.39" height="15" rx="1" fill="#076a76"/><text x="323.39" y="369">507.0</text>
+<rect x="774" y="355" width="127.65" height="15" rx="1" fill="#076a76"/><text x="909.64" y="369">0.521</text>
+<path d="M32 394H1088" stroke="#cfd8e4"/><text x="32" y="441" font-weight="bold">3M</text>
+<text x="144" y="423" fill="#ac451c">Prometheus</text>
+<rect x="310" y="409" width="42.51" height="15" rx="1" fill="#ac451c"/><text x="360.51" y="423">4,000.6</text>
+<rect x="774" y="409" width="55.37" height="15" rx="1" fill="#ac451c"/><text x="837.37" y="423">0.226</text>
+<text x="144" y="453" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="439" width="17.79" height="15" rx="1" fill="#076a76"/><text x="335.79" y="453">1,674.6</text>
+<rect x="774" y="439" width="113.68" height="15" rx="1" fill="#076a76"/><text x="895.68" y="453">0.464</text>
+<path d="M32 478H1088" stroke="#cfd8e4"/><text x="32" y="525" font-weight="bold">5M</text>
+<text x="144" y="507" fill="#ac451c">Prometheus</text>
+<rect x="310" y="493" width="72.91" height="15" rx="1" fill="#ac451c"/><text x="390.91" y="507">6,862.2</text>
+<rect x="774" y="493" width="55.12" height="15" rx="1" fill="#ac451c"/><text x="837.12" y="507">0.225</text>
+<text x="144" y="537" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="523" width="29.20" height="15" rx="1" fill="#076a76"/><text x="347.20" y="537">2,747.8</text>
+<rect x="774" y="523" width="107.56" height="15" rx="1" fill="#076a76"/><text x="889.56" y="537">0.439</text>
+<path d="M32 562H1088" stroke="#cfd8e4"/><text x="32" y="609" font-weight="bold">10M</text>
+<text x="144" y="591" fill="#ac451c">Prometheus</text>
+<rect x="310" y="577" width="146.89" height="15" rx="1" fill="#ac451c"/><text x="464.89" y="591">13,824.7</text>
+<rect x="774" y="577" width="135.98" height="15" rx="1" fill="#ac451c"/><text x="917.98" y="591">0.555</text>
+<text x="144" y="621" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="607" width="48.77" height="15" rx="1" fill="#076a76"/><text x="366.77" y="621">4,590.5</text>
+<rect x="774" y="607" width="153.37" height="15" rx="1" fill="#076a76"/><text x="935.37" y="621">0.626</text>
+<path d="M32 646H1088" stroke="#cfd8e4"/><text x="32" y="693" font-weight="bold">20M</text>
+<text x="144" y="675" fill="#ac451c">Prometheus</text>
+<rect x="310" y="661" width="244.46" height="15" rx="1" fill="#ac451c"/><text x="562.46" y="675">23,008.3</text>
+<rect x="774" y="661" width="109.52" height="15" rx="1" fill="#ac451c"/><text x="891.51" y="675">0.447</text>
+<text x="144" y="705" fill="#076a76">VictoriaMetrics</text>
+<rect x="310" y="691" width="57.40" height="15" rx="1" fill="#076a76"/><text x="375.40" y="705">5,402.5</text>
+<rect x="774" y="691" width="112.21" height="15" rx="1" fill="#076a76"/><text x="894.21" y="705">0.458</text>
+<text x="32" y="767" font-size="15">Early observations only. Warm-up and window length vary. At 20M, both engines used 200 targets instead of 100.</text>
+</g></svg>

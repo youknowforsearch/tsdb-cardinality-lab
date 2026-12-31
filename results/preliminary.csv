@@ -1,0 +1,15 @@
+series,engine,interval_s,observed_warmup_s,window_s,readings,source_span_s,mean_cores,median_rss_mib,throttled_periods,periods,trace
+100000,Prometheus,1,,60,5,54.73,0.268,289.0,0,547,results/prom-pilot1-warm.jsonl
+100000,VictoriaMetrics,1,,60,6,63.02,0.399,160.6,0,630,results/vm-pilot2-warm.jsonl
+500000,Prometheus,5,80.9,60,5,56.39,0.221,712.7,0,564,results/prom-a500p1-warm.jsonl
+500000,VictoriaMetrics,5,81.4,60,5,73.4,0.731,318.8,0,734,results/vm-a500v1-warm.jsonl
+1000000,Prometheus,10,87.0,60,5,60.87,0.252,1441.4,0,571,results/prom-a1mp1-warm.jsonl
+1000000,VictoriaMetrics,10,80.9,60,5,53.36,0.521,507.0,0,485,results/vm-a1mv1-warm.jsonl
+3000000,Prometheus,30,80.3,60,5,51.92,0.226,4000.6,0,386,results/prom-a3mp1-warm.jsonl
+3000000,VictoriaMetrics,30,81.1,60,5,68.05,0.464,1674.6,0,493,results/vm-a3mv1-warm.jsonl
+5000000,Prometheus,50,91.3,60,4,46.59,0.225,6862.2,0,344,results/prom-a5mp1-warm.jsonl
+5000000,VictoriaMetrics,50,90.8,60,4,49.61,0.439,2747.8,0,305,results/vm-a5mv1-warm.jsonl
+10000000,Prometheus,100,141.3,100,7,93.98,0.555,13824.7,13,633,results/prom-a10mp1-warm.jsonl
+10000000,VictoriaMetrics,100,141.5,100,8,101.33,0.626,4590.5,0,664,results/vm-a10mv1-warm.jsonl
+20000000,Prometheus,200,421.2,200,14,199.24,0.447,23008.3,0,1382,results/prom-a20mp2-warm.jsonl
+20000000,VictoriaMetrics,200,420.9,200,14,193.02,0.458,5402.5,0,1117,results/vm-a20mv2-warm.jsonl

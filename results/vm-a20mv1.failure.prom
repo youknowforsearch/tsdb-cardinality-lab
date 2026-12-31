@@ -1,0 +1,4 @@
+vm_promscrape_scrapes_failed_total 34
+vm_promscrape_scrapes_total{status_code="200"} 34
+vm_rows_added_to_storage_total 238
+vm_new_timeseries_created_total 238

@@ -1,0 +1,52 @@
+{
+  "start": [
+    1798739182.6107562,
+    [
+      "vm_rows_inserted_total{type=\"csvimport\"} 0",
+      "vm_rows_inserted_total{type=\"datadogsketches\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv1\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv2\"} 0",
+      "vm_rows_inserted_total{type=\"graphite\"} 0",
+      "vm_rows_inserted_total{type=\"influx\"} 0",
+      "vm_rows_inserted_total{type=\"native\"} 0",
+      "vm_rows_inserted_total{type=\"newrelic\"} 0",
+      "vm_rows_inserted_total{type=\"opentelemetry\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdb\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdbhttp\"} 0",
+      "vm_rows_inserted_total{type=\"prometheus\"} 0",
+      "vm_rows_inserted_total{type=\"promremotewrite\"} 0",
+      "vm_rows_inserted_total{type=\"promscrape\"} 739138",
+      "vm_rows_inserted_total{type=\"vmimport\"} 0",
+      "vm_rows_inserted_total{type=\"zabbixconnector\"} 0"
+    ]
+  ],
+  "end": [
+    1798739197.7562118,
+    [
+      "vm_rows_inserted_total{type=\"csvimport\"} 0",
+      "vm_rows_inserted_total{type=\"datadogsketches\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv1\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv2\"} 0",
+      "vm_rows_inserted_total{type=\"graphite\"} 0",
+      "vm_rows_inserted_total{type=\"influx\"} 0",
+      "vm_rows_inserted_total{type=\"native\"} 0",
+      "vm_rows_inserted_total{type=\"newrelic\"} 0",
+      "vm_rows_inserted_total{type=\"opentelemetry\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdb\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdbhttp\"} 0",
+      "vm_rows_inserted_total{type=\"prometheus\"} 0",
+      "vm_rows_inserted_total{type=\"promremotewrite\"} 0",
+      "vm_rows_inserted_total{type=\"promscrape\"} 2277834",
+      "vm_rows_inserted_total{type=\"vmimport\"} 0",
+      "vm_rows_inserted_total{type=\"zabbixconnector\"} 0"
+    ]
+  ],
+  "queries": {
+    "count(up{job=\"lab\"})": null,
+    "sum(up{job=\"lab\"})": null,
+    "sum(scrape_samples_scraped{job=\"lab\"})": null,
+    "count(lab_value)": null,
+    "sum(count_over_time(lab_value[10s]))": null,
+    "sum(min_over_time(up{job=\"lab\"}[15s]))": null
+  }
+}

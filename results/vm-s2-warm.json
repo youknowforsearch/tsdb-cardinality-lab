@@ -1,0 +1,70 @@
+{
+  "start": [
+    1798739209.7763638,
+    [
+      "vm_rows_inserted_total{type=\"csvimport\"} 0",
+      "vm_rows_inserted_total{type=\"datadogsketches\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv1\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv2\"} 0",
+      "vm_rows_inserted_total{type=\"graphite\"} 0",
+      "vm_rows_inserted_total{type=\"influx\"} 0",
+      "vm_rows_inserted_total{type=\"native\"} 0",
+      "vm_rows_inserted_total{type=\"newrelic\"} 0",
+      "vm_rows_inserted_total{type=\"opentelemetry\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdb\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdbhttp\"} 0",
+      "vm_rows_inserted_total{type=\"prometheus\"} 0",
+      "vm_rows_inserted_total{type=\"promremotewrite\"} 0",
+      "vm_rows_inserted_total{type=\"promscrape\"} 3487241",
+      "vm_rows_inserted_total{type=\"vmimport\"} 0",
+      "vm_rows_inserted_total{type=\"zabbixconnector\"} 0"
+    ]
+  ],
+  "end": [
+    1798739224.9730828,
+    [
+      "vm_rows_inserted_total{type=\"csvimport\"} 0",
+      "vm_rows_inserted_total{type=\"datadogsketches\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv1\"} 0",
+      "vm_rows_inserted_total{type=\"datadogv2\"} 0",
+      "vm_rows_inserted_total{type=\"graphite\"} 0",
+      "vm_rows_inserted_total{type=\"influx\"} 0",
+      "vm_rows_inserted_total{type=\"native\"} 0",
+      "vm_rows_inserted_total{type=\"newrelic\"} 0",
+      "vm_rows_inserted_total{type=\"opentelemetry\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdb\"} 0",
+      "vm_rows_inserted_total{type=\"opentsdbhttp\"} 0",
+      "vm_rows_inserted_total{type=\"prometheus\"} 0",
+      "vm_rows_inserted_total{type=\"promremotewrite\"} 0",
+      "vm_rows_inserted_total{type=\"promscrape\"} 5004790",
+      "vm_rows_inserted_total{type=\"vmimport\"} 0",
+      "vm_rows_inserted_total{type=\"zabbixconnector\"} 0"
+    ]
+  ],
+  "queries": {
+    "count(up{job=\"lab\"})": [
+      1798739225,
+      "100"
+    ],
+    "sum(up{job=\"lab\"})": [
+      1798739225,
+      "100"
+    ],
+    "sum(scrape_samples_scraped{job=\"lab\"})": [
+      1798739225,
+      "100000"
+    ],
+    "count(lab_value)": [
+      1798739225,
+      "100000"
+    ],
+    "sum(count_over_time(lab_value[10s]))": [
+      1798739225,
+      "1000000"
+    ],
+    "sum(min_over_time(up{job=\"lab\"}[15s]))": [
+      1798739226,
+      "100"
+    ]
+  }
+}
